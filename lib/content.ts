@@ -120,7 +120,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/tara-krishnaswamy.jpg",
     role: "Policy Counsel",
     bio: [
-      "Tara works on democracy, federalism and public policy. She co-founded Political Shakti, a non-partisan collective that presses for more women MLAs and MPs. Earlier, she was Director of Software Development, Asia Pacific, at Oracle. Political Shakti's Selfless Selfie campaign for the Bihar elections won a Cannes Lions Gold and two Silvers in 2022. It also won the Spikes Asia Grand Prix and two Clio Bronzes for social impact.",
+      "Tara advises ECL on policy engagement and its work with governments and the judiciary. She works on democracy, federalism and public policy, and co-founded Political Shakti, a non-partisan collective that presses for more women MLAs and MPs. Earlier, she was Director of Software Development, Asia Pacific, at Oracle. Political Shakti's Selfless Selfie campaign for the Bihar elections won a Cannes Lions Gold and two Silvers in 2022. It also won the Spikes Asia Grand Prix and two Clio Bronzes for social impact.",
       "She has presented to two Rajya Sabha Standing Committees and to the Justice Verma Committee on rape law reform. She was a special invitee to the 15th Finance Commission workshop on fiscal federalism. As co-founder of Citizens for Bengaluru, she worked with the Karnataka government on suburban rail and bus lanes, and with the BBMP on ward committees. For 12 years she has advised election campaigns, from city wards to national races.",
       "Before Oracle, Tara held regional and engineering leadership roles at Sun Microsystems and Hewlett-Packard. She holds US patents and a President's Award. She writes for the Times of India, Hindustan Times, Mint and Deccan Herald, and contributed to Penguin's Her Right to Equality.",
     ],
@@ -132,7 +132,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/divya-kumar-garg.jpg",
     role: "Strategic Advisor",
     bio: [
-      "Divya leads growth and strategy at Rodha, which aims to bridge costly private schooling and India's public institutions after school. Before that, Divya worked at McKinsey & Company in Gurugram. A lawyer turned business executive, he earned his MBA at IIM Ahmedabad.",
+      "Divya advises ECL on its strategic partnerships. He leads growth and strategy at Rodha, which aims to bridge costly private schooling and India's public institutions after school. Before that, Divya worked at McKinsey & Company in Gurugram. A lawyer turned business executive, he earned his MBA at IIM Ahmedabad.",
       "Divya interned at S&R Associates, which made him a pre-placement offer, and spent two years teaching and consulting at Unacademy.",
     ],
     edu: ["MBA, Indian Institute of Management Ahmedabad", "B.A. LL.B. (Hons.), National Law School of India University"],
@@ -153,7 +153,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/amit-agrawal.jpg",
     role: "Of Counsel",
     bio: [
-      "Amit is an advocate practising in Raipur and Delhi. He handles commercial disputes and advises businesses across Chhattisgarh on contracts, compliance, arbitration and real estate. Earlier, he was an Associate at Cyril Amarchand Mangaldas in Bengaluru.",
+      "Amit leads ECL's Raipur office. An advocate practising in Raipur and Delhi, he handles commercial disputes and advises businesses across Chhattisgarh on contracts, compliance, arbitration and real estate. Earlier, he was an Associate at Cyril Amarchand Mangaldas in Bengaluru.",
       "At Cyril Amarchand Mangaldas, he worked on M&A and private equity deals, property transactions and commercial litigation. He ran due diligence, drafted share purchase agreements and schemes of amalgamation, and advised on stamp duty and registration.",
     ],
     edu: ["B.Sc. LL.B. (Hons.), Gujarat National Law University, Gandhinagar"],
@@ -164,7 +164,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/aman-naqvi.jpg",
     role: "Of Counsel",
     bio: [
-      "Aman is an advocate practising in Delhi and Prayagraj (Allahabad). He works on constitutional litigation, criminal matters and high-stakes commercial disputes.",
+      "Aman leads ECL's presence in Delhi and Prayagraj (Allahabad). An advocate practising in both cities, he works on constitutional litigation, criminal matters and high-stakes commercial disputes.",
       "He was an Associate in the chambers of Shadan Farasat, Senior Advocate. Before that, he spent three years as an Advocate at Farasat Law Offices.",
     ],
     edu: ["B.A. LL.B., Chanakya National Law University, Patna"],
@@ -174,10 +174,10 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/vandana-bansal.jpg",
     role: "Of Counsel",
     bio: [
-      "Vandana is an advocate practising in Raipur and Delhi on insolvency, corporate and commercial matters. Before going into practice, Vandana spent four years as In-House Counsel at Tech Mahindra.",
-      "Published work covers the Insolvency and Bankruptcy Code, including the rights of dissenting financial creditors. Vandana's LL.M. thesis examined corporate rescue and the real estate sector.",
+      "Vandana advises ECL on its work with in-house legal teams. An advocate practising in Raipur and Delhi, she handles insolvency, corporate and commercial matters. Before going into practice, she spent four years as In-House Counsel at Tech Mahindra.",
+      "Published work covers the Insolvency and Bankruptcy Code, including the rights of dissenting financial creditors. Her LL.M. thesis examined corporate rescue and the real estate sector.",
     ],
-    edu: ["LL.M., National Law University, Delhi", "Amity University"],
+    edu: ["LL.M., National Law University, Delhi", "B.A. LL.B., Amity University"],
   },
 ];
 
