@@ -21,7 +21,7 @@ export const GRAPH_NODES = [
   { label: "University of Vienna", x: 640, y: 178, note: "The University of Vienna is among Europe’s oldest universities. Binit earned a European Master in Law and Economics there." },
   { label: "Supreme Court of India", x: 640, y: 432, note: "Binit and Prannv have appeared before the Supreme Court in varied disputes. Prannv clerked for Justice B.V. Nagarathna and is Assisting Counsel to the Court’s Legal Services Committee." },
   { label: "Competition Commission", x: 560, y: 668, note: "The CCI is India’s antitrust regulator. Binit has appeared before it on merger filings and antitrust cases." },
-  { label: "Bae, Kim & Lee", x: 668, y: 832, note: "Bae, Kim & Lee is one of South Korea’s largest law firms. Binit trained there for 6 months in its technology and corporate teams." },
+  { label: "Bae, Kim & Lee", x: 668, y: 832, note: "Bae, Kim & Lee is one of South Korea’s largest law firms. Binit trained there in its technology and corporate teams." },
   { label: "BigLaw", x: 316, y: 798, note: "Khaitan & Co is one of India’s oldest and largest law firms. Binit worked in its PE/VC team in Bengaluru." },
   { label: "Deloitte New York", x: 168, y: 628, note: "Prannv worked in the international tax team at Deloitte’s New York office." },
   { label: "Lucio AI", x: 250, y: 408, note: "Lucio is a USD 5 million-funded legal AI company. As its Head of Strategy, Binit led UK/EU markets, hiring, product, and growth." },
