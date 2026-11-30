@@ -90,7 +90,7 @@ export const PARTNERS = [
     photo: "/img/binit-agrawal.jpg",
     role: "Co-founder",
     bio: [
-      "Binit advises on transactions, corporate work and regulatory compliance. He worked in the PE/VC team at Khaitan & Co, and filed merger notices before the CCI at Axiom5 Law Chambers, a competition boutique. He also trained for six months with the technology and corporate teams of Bae, Kim & Lee in Seoul. As Head of Strategy at Lucio, a legal AI company, he led its expansion abroad, fundraising and hiring.",
+      "Binit advises on transactions, corporate work and regulatory compliance. He worked in the corporate practice group at Khaitan & Co and practised competition law at Axiom5 Law Chambers. He also trained with the technology and corporate teams of Bae, Kim & Lee in Seoul. As Head of Strategy at Lucio, he led expansion, fundraising and hiring.",
       "He has worked as a consultant with UNDP, the Digital Cooperation Organisation in Saudi Arabia, Open Society Foundations and GIZ. He is an Affiliate Fellow of the Cyril Shroff Centre for AI, Law & Regulation, and has appeared before the Supreme Court, several High Courts and the NCLAT.",
     ],
     edu: ["B.A. LL.B. (Hons.), National Law School of India University", "M.A. LL.M., University of Vienna (European Master in Law and Economics)"],
