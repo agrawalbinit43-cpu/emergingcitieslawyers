@@ -164,7 +164,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     photo: "/img/aman-naqvi.jpg",
     role: "Of Counsel",
     bio: [
-      "Aman leads ECL's presence in Delhi and Prayagraj (Allahabad). A litigator, he handles commercial and infrastructure disputes, land and corporate litigation, insolvency, constitutional law and criminal matters. His work runs from the Supreme Court and High Courts to specialised tribunals.",
+      "Aman leads ECL's presence in Delhi and Prayagraj. A litigator, he handles commercial and infrastructure disputes, land and corporate litigation, insolvency, constitutional law and criminal matters. His work runs from the Supreme Court and High Courts to specialised tribunals.",
       "For businesses and infrastructure companies, he acts on contract and project claims, land and property rights, cases against public authorities and challenges tied to arbitration. He also handles corporate disputes, including before the National Company Law Tribunal.",
       "In public law, he has represented people and communities facing demolition, displacement, loss of livelihood and arbitrary state action. This work rests on constitutional protections, due process and civil liberties. In criminal matters, he works on serious charges under special statutes, personal liberty and constitutional remedies.",
       "He was an Associate in the chambers of Shadan Farasat, Senior Advocate. Before that, he spent three years as an Advocate at Farasat Law Offices.",
