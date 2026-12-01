@@ -363,7 +363,7 @@
 /* credentials line on the Team band: slow, quiet, pauses on hover and shows a short note */
 .cred { position: relative; margin-bottom: clamp(32px,3.5vw,48px); }
 .cred-band { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 64px), transparent); }
-.cred-track { display: flex; width: max-content; animation: cred-loop 80s linear infinite; }
+.cred-track { display: flex; width: max-content; animation: cred-loop 70s linear infinite; }
 .cred-band.is-paused .cred-track, .cred-band:focus-within .cred-track { animation-play-state: paused; }
 .cred-item { flex: none; padding-right: clamp(28px,2.8vw,44px); }
 .cred-name { display: inline-block; padding: 6px 0; font-family: var(--font-display); font-size: 15.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; color: color-mix(in oklab, var(--color-rose) 55%, transparent); cursor: default; transition: color .3s; outline-offset: 4px; }
