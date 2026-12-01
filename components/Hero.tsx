@@ -77,14 +77,10 @@ export default function Hero() {
             <span aria-hidden="true" className="max-md:pl-[.8em]!"><span>emerging</span></span>
             <span aria-hidden="true"><span>India.</span></span>
           </h1>
-          <p data-hero className="lede mt-[clamp(28px,5vh,48px)] max-w-[30em] text-[clamp(17px,1.3vw,20px)] leading-[1.6] text-rose/75 [text-wrap:pretty] md:ml-auto md:mt-[clamp(32px,5vh,56px)] md:w-[38%]">
+          <p data-hero className="lede mt-[clamp(28px,5vh,48px)] max-w-[30em] text-[clamp(17px,1.3vw,20px)] leading-[1.6] text-rose/75 [text-wrap:pretty] md:ml-auto md:-mt-[calc(var(--h1)*0.7)] md:w-[38%]">
             We are an AI-native law firm for emerging businesses, emerging cities, and audacious individuals. Our lawyers trained at leading law schools and firms in India and abroad. We aspire to take that standard of counsel beyond big legal budgets. We use AI for everything automatable, and aim to make consuming legal services joyful.
           </p>
         </div>
-      </div>
-      <div data-hero className="cue pointer-events-none absolute bottom-6 left-[clamp(20px,4vw,56px)] z-10 hidden items-center gap-4 font-display text-xs font-semibold uppercase tracking-[0.14em] text-rose/60 md:flex">
-        <span aria-hidden="true" className="cue-line" />
-        <span>Scroll</span>
       </div>
     </header>
   );
