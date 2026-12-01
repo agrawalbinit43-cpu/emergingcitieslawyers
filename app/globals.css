@@ -359,3 +359,29 @@
 @keyframes team-ring { to { stroke-dashoffset: 0; } }
 .team-ring { animation: team-ring linear forwards; }
 @media (prefers-reduced-motion: reduce) { .team-ring { animation: none; stroke-dashoffset: 1; } }
+
+/* team graph: the hero graph retold for the two people on screen */
+.team-graph .graph line.field { stroke-opacity: .09; }
+.team-graph .graph line.thread { stroke: var(--color-gold); stroke-opacity: .7; stroke-width: 1.25; stroke-dashoffset: 1; animation: team-thread 1.2s cubic-bezier(.2,.7,.2,1) forwards; }
+.team-graph .graph line.thread.dim { stroke-opacity: .16; }
+.team-graph .graph line.thread.lit { stroke-opacity: 1; stroke-width: 2; }
+.team-graph .graph .pt { transition: opacity .5s; }
+.team-graph .graph .pt.off { opacity: .3; }
+.team-graph .graph .pt.off circle { fill: var(--color-rose); fill-opacity: .5; stroke: none; }
+.team-graph .graph .pt.on { cursor: help; }
+.team-graph .graph .pt.on circle { fill: var(--color-gold); stroke: var(--color-gold); }
+.team-graph .graph text { font-size: 21px; }
+.team-graph .graph .who circle { fill: var(--color-gold); stroke: var(--color-gold); }
+.team-graph .graph .who .pulse { fill: none; animation: team-pulse 3.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.team-graph .graph .who text { font-size: 19px; font-weight: 700; fill: var(--color-gold); letter-spacing: .1em; }
+@keyframes team-thread { to { stroke-dashoffset: 0; } }
+@keyframes team-pulse { 0% { transform: scale(1); opacity: .9; } 80%, 100% { transform: scale(3); opacity: 0; } }
+
+/* education lines on team cards: a gold degree mark, the institution in rose, one slow shimmer as the card arrives */
+.edu-inst { background: linear-gradient(100deg, var(--color-rose) 40%, var(--color-gold-light) 50%, var(--color-rose) 60%) 0 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: edu-glint 2.6s ease-out .4s 1 both; }
+@keyframes edu-glint { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .team-graph .graph line.thread { animation: none; stroke-dashoffset: 0; }
+  .team-graph .graph .who .pulse { animation: none; opacity: 0; }
+  .edu-inst { animation: none; background: none; color: var(--color-rose); }
+}
