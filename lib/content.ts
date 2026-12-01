@@ -16,21 +16,34 @@ export const SECTIONS = [
 export const GRAPH_VIEW = { w: 760, h: 880 };
 export const GRAPH_HUB = { label: "ECL", x: 410, y: 480, note: "Emerging Cities Lawyers: where it all comes together." };
 export const GRAPH_NODES = [
-  { label: "Yale", x: 150, y: 220, note: "Yale Law School is one of the world’s foremost law schools. Prannv earned his LL.M. there." },
+  { label: "Yale Law School", x: 150, y: 220, note: "Yale Law School is one of the world’s foremost law schools. Prannv earned his LL.M. there." },
   { label: "NLSIU", x: 440, y: 62, note: "National Law School of India University is India’s best law school. Binit and Prannv both studied law there." },
   { label: "University of Vienna", x: 640, y: 178, note: "The University of Vienna is among Europe’s oldest universities. Binit earned a European Master in Law and Economics there." },
-  { label: "Supreme Court of India", x: 640, y: 432, note: "Binit and Prannv have appeared before the Supreme Court in varied disputes. Prannv clerked for Justice B.V. Nagarathna and is Assisting Counsel to the Court’s Legal Services Committee." },
-  { label: "Competition Commission", x: 560, y: 668, note: "The CCI is India’s antitrust regulator. Binit has appeared before it on merger filings and antitrust cases." },
+  { label: "Supreme Court of India", x: 640, y: 432, note: "Several of our counsel have appeared and worked before the Supreme Court of India. Prannv clerked for Justice B.V. Nagarathna and is Assisting Counsel to the Court’s Legal Services Committee." },
+  { label: "NCLAT", x: 560, y: 668, note: "The National Company Law Appellate Tribunal hears appeals in company and insolvency matters. Several of our counsel have appeared before it and other tribunals." },
   { label: "Bae, Kim & Lee", x: 668, y: 832, note: "Bae, Kim & Lee is one of South Korea’s largest law firms. Binit trained there in its technology and corporate teams." },
-  { label: "BigLaw", x: 316, y: 798, note: "Khaitan & Co is one of India’s oldest and largest law firms. Binit worked in its PE/VC team in Bengaluru." },
+  { label: "Khaitan & Company", x: 316, y: 798, note: "Khaitan & Company is one of India’s oldest and largest law firms. Binit worked in its corporate team in Bengaluru." },
   { label: "Deloitte New York", x: 168, y: 628, note: "Prannv worked in the international tax team at Deloitte’s New York office." },
   { label: "Lucio AI", x: 250, y: 408, note: "Lucio is a USD 5 million-funded legal AI company. As its Head of Strategy, Binit led UK/EU markets, hiring, product, and growth." },
   { label: "Information Society Project", x: 495, y: 262, note: "The Information Society Project is Yale Law School’s centre for law and technology. Prannv was a Resident Fellow there." },
   { label: "Centre for Policy Research", x: 110, y: 520, note: "The Centre for Policy Research is one of India’s leading public policy think tanks. Prannv was a Research Associate there." },
   { label: "UNDP", x: 720, y: 560, note: "The United Nations Development Programme works in about 170 countries. Binit is empanelled with it as an expert in AI and law." },
+  { label: "CNLU Patna", x: 300, y: 140, note: "Chanakya National Law University, Patna. Prannv is a Visiting Lecturer there, and Aman earned his B.A. LL.B. there." },
+  { label: "University of South Carolina", x: 90, y: 330, note: "Tara earned her M.S. in Computer Science at the University of South Carolina." },
+  { label: "LSE", x: 270, y: 530, note: "The London School of Economics and Political Science. Tara completed a certificate in public policy analysis there." },
+  { label: "Oracle", x: 350, y: 310, note: "Tara was Director of Software Development, Asia Pacific, at Oracle." },
+  { label: "IIM Ahmedabad", x: 505, y: 150, note: "The Indian Institute of Management Ahmedabad. Divya earned his MBA there." },
+  { label: "McKinsey", x: 710, y: 310, note: "Divya worked at McKinsey & Company in Gurugram." },
+  { label: "NLIU Bhopal", x: 400, y: 190, note: "National Law Institute University, Bhopal. Vikram earned his B.A. LL.B. there." },
+  { label: "University College London", x: 110, y: 790, note: "Vikram earned his LL.M. at University College London." },
+  { label: "Humboldt University", x: 380, y: 620, note: "Humboldt University of Berlin. Vikram earned his PhD there." },
+  { label: "GNLU", x: 540, y: 560, note: "Gujarat National Law University, Gandhinagar. Amit earned his B.Sc. LL.B. (Hons.) there." },
+  { label: "Cyril Amarchand Mangaldas", x: 480, y: 730, note: "Amit was an Associate at Cyril Amarchand Mangaldas in Bengaluru." },
+  { label: "Tech Mahindra", x: 700, y: 710, note: "Vandana spent four years as In-House Counsel at Tech Mahindra." },
+  { label: "NLU Delhi", x: 270, y: 700, note: "National Law University, Delhi. Vandana earned her LL.M. there." },
 ];
 /** Every node links to the hub; these few links join nodes of the same kind, without closing into a ring. */
-export const GRAPH_LINKS: [number, number][] = [[0, 8], [0, 9], [7, 10], [4, 11], [1, 2], [3, 4], [6, 5], [7, 6]];
+export const GRAPH_LINKS: [number, number][] = [[0, 8], [0, 9], [7, 10], [4, 11], [1, 2], [3, 4], [6, 5], [7, 6], [13, 15], [14, 15], [16, 17], [19, 20], [21, 22], [12, 18]];
 
 export const PRACTICE = [
   ["Start-ups & venture financing", "Incorporation, ESOPs, term sheets and funding rounds."],
@@ -103,7 +116,7 @@ export const PARTNERS = [
     role: "Co-founder",
     bio: [
       "Prannv specialises in commercial disputes and tax matters. He clerked for Justice B.V. Nagarathna at the Supreme Court of India, then practised trial and appellate litigation at Farasat Law Offices before the Supreme Court and High Courts. Earlier, he worked in the international tax team at Deloitte, New York. He is a member of the Appeal Committee of the Delhi Soccer Association.",
-      "He was a Research Associate at the Centre for Policy Research and a Visiting Researcher at the Centre de Sciences Humaines. He is Assisting Counsel to the Supreme Court Legal Services Committee and a special invitee to the Karnataka High Court’s Accessibility Committee.",
+      "He was a Research Associate at the Centre for Policy Research and a Visiting Researcher at the Centre de Sciences Humaines. He is Assisting Counsel to the Supreme Court Legal Services Committee and a special invitee to the Karnataka High Court’s Accessibility Committee. He is also a Visiting Lecturer at Chanakya National Law University, Patna.",
       "At Yale Law School he studied corporate and international tax. He was a Resident Fellow at the Information Society Project and is associated with the Paul Tsai China Center. He served as Editor of the Yale Journal on Regulation and the Yale Law & Policy Review. Through the Lowenstein International Human Rights Clinic, he advised domestic and international civil society organisations. He was also part of the Ludwig Program in Public Sector Leadership and holds the MacMillan Translation Fellowship.",
     ],
     edu: ["LL.M., Yale Law School", "B.A. LL.B. (Hons.), National Law School of India University"],
