@@ -91,7 +91,7 @@ export default function Site() {
                 AI does the groundwork. Lawyers own the advice.
               </p>
               <p data-reveal="rise" className="max-w-[34em] text-[clamp(18px,1.35vw,21px)] leading-[1.6] [text-wrap:pretty]">
-                Our AI tools keep matters moving and private. That leaves us time for the question you brought.
+                Our AI tools keep matters moving and private. That leaves us time for the questions you brought.
               </p>
             </div>
           </div>
