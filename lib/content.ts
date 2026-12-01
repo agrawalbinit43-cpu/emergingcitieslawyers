@@ -138,17 +138,6 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     edu: ["MBA, Indian Institute of Management Ahmedabad", "B.A. LL.B. (Hons.), National Law School of India University"],
   },
   {
-    name: "Ayushman Tripathi",
-    linkedin: "https://www.linkedin.com/in/ayushman-tripathi/",
-    photo: "/img/ayushman-tripathi.jpg",
-    role: "Technology Consultant",
-    bio: [
-      "Ayushman advises ECL on legal technology, data protection and AI governance. He designs AI-enabled workflows for regulatory and transactional documents.",
-      "His research covers the DPDP Act, 2023, the IT Rules, 2021, competition law in digital markets and intellectual property. He has taught at MNLU Mumbai and as guest faculty at TISS. He has presented at Georgetown University and Queen Mary University of London. He has written two books.",
-    ],
-    edu: ["Ph.D., Hidayatullah National Law University, Raipur", "LL.M., Maharashtra National Law University, Mumbai"],
-  },
-  {
     name: "Amit Agrawal",
     photo: "/img/amit-agrawal.jpg",
     role: "Of Counsel",

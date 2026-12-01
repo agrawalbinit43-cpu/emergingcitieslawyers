@@ -201,7 +201,6 @@ export default function AiChamber() {
                 </div>
               </div>
               <figcaption className="pt-6 md:pt-4">
-                <span className="mb-2 block font-text text-[20px] italic text-gold-deep md:mb-1 md:mr-3 md:inline">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mb-2 font-display text-[19px] font-semibold text-maroon md:inline">{name}</h3>
                 <p className="max-w-[28em] text-base leading-[1.55] md:mt-1.5">{what}</p>
               </figcaption>
