@@ -75,6 +75,8 @@ export default function TeamCarousel({ people }: { people: Person[] }) {
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const [paused, setPaused] = useState(false);
   const reduced = useRef(false);
+  const box = useRef<HTMLDivElement>(null);
+  const [seen, setSeen] = useState(false);
 
   const go = useCallback((d: number) => setIdx((i) => (i + d > last ? 0 : i + d < 0 ? last : i + d)), [last]);
   const toggle = (n: string) => setOpen((o) => ({ ...o, [n]: !o[n] }));
@@ -84,13 +86,22 @@ export default function TeamCarousel({ people }: { people: Person[] }) {
     reduced.current = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   }, []);
 
+  // the row starts rotating only once it scrolls into view
   useEffect(() => {
-    if (last === 0 || paused || anyOpen || reduced.current) return;
+    const el = box.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setSeen(true); io.disconnect(); } }, { threshold: 0.4 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!seen || last === 0 || paused || anyOpen || reduced.current) return;
     const t = window.setTimeout(() => go(1), ROTATE_MS);
     return () => window.clearTimeout(t);
-  }, [idx, paused, anyOpen, last, go]);
+  }, [idx, seen, paused, anyOpen, last, go]);
 
-  const running = last > 0 && !paused && !anyOpen;
+  const running = seen && last > 0 && !paused && !anyOpen;
 
   return (
     <>
@@ -103,6 +114,7 @@ export default function TeamCarousel({ people }: { people: Person[] }) {
 
       {/* Desktop: rotating row of three */}
       <div
+        ref={box}
         className="relative hidden md:block"
         role="region"
         aria-roledescription="carousel"

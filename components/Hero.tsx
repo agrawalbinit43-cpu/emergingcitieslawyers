@@ -77,7 +77,7 @@ export default function Hero() {
             <span aria-hidden="true" className="max-md:pl-[.8em]!"><span>emerging</span></span>
             <span aria-hidden="true"><span>India.</span></span>
           </h1>
-          <p data-hero className="lede mt-[clamp(28px,5vh,48px)] max-w-[30em] text-[clamp(17px,1.3vw,20px)] leading-[1.6] text-rose/75 [text-wrap:pretty] md:ml-auto md:-mt-[calc(var(--h1)*0.3)] md:w-[38%]">
+          <p data-hero className="lede mt-[clamp(28px,5vh,48px)] max-w-[30em] text-[clamp(17px,1.3vw,20px)] leading-[1.6] text-rose/75 hyphens-manual [text-wrap:pretty] md:text-justify md:ml-auto md:-mt-[calc(var(--h1)*0.3)] md:w-[38%]">
             We are an AI-native law firm for emerging businesses, emerging cities, and audacious individuals. Our lawyers trained at leading law schools and firms in India and abroad. We aspire to take that standard of counsel beyond big legal budgets. We use AI for everything automatable, and aim to make the experience of consuming legal services joyful.
           </p>
         </div>

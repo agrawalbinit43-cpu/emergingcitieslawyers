@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GRAPH_NODES } from "@/lib/content";
 
 /**
@@ -12,6 +12,16 @@ import { GRAPH_NODES } from "@/lib/content";
 export default function Credentials() {
   const root = useRef<HTMLDivElement>(null);
   const [tip, setTip] = useState<{ i: number; x: number } | null>(null);
+  const [live, setLive] = useState(false);
+
+  // the line starts moving only once the Team band scrolls into view
+  useEffect(() => {
+    const el = root.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setLive(true); io.disconnect(); } }, { threshold: 0.5 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   const show = (i: number, el: HTMLElement) => {
     const box = root.current!.getBoundingClientRect();
@@ -44,7 +54,7 @@ export default function Credentials() {
       onMouseLeave={() => setTip(null)}
       onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setTip(null); }}
     >
-      <div className={`cred-band${tip ? " is-paused" : ""}`}>
+      <div className={`cred-band${live ? "" : " is-idle"}${tip ? " is-paused" : ""}`}>
         <ul className="cred-track">
           {row(false)}
           {row(true)}
