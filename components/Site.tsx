@@ -101,13 +101,11 @@ export default function Site() {
 
         </section>
 
-        <section id="team" className={`on-maroon overflow-x-clip bg-maroon text-rose ${SECTION}`}>
-          <div className={WRAP}>
-            <Credentials />
-          </div>
+        <section id="team" className="on-maroon overflow-x-clip bg-maroon pb-[clamp(88px,10vw,144px)] pt-[clamp(56px,6vw,88px)] text-rose">
           <div className={`${WRAP} ${ROW}`}>
             <h2 className={NOTE}>Team</h2>
             <div className={MAIN}>
+              <Credentials />
               <TeamCarousel people={[...PARTNERS, ...TEAM]} />
             </div>
           </div>
