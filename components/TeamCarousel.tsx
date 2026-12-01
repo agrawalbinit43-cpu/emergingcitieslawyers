@@ -23,7 +23,7 @@ function Card({ p, open, onToggle }: { p: Person; open: boolean; onToggle: () =>
   const id = `bio-${p.name.toLowerCase().replace(/[^a-z]+/g, "-")}`;
   return (
     <article>
-      <div className="mb-5 aspect-[4/5] w-full max-w-[260px] overflow-hidden bg-paper">
+      <div className="mb-5 aspect-[4/5] w-full max-w-[200px] md:max-w-[260px] overflow-hidden bg-paper">
         {p.photo ? (
           <img src={p.photo} alt={p.name} width={480} height={600} decoding="async" className="h-full w-full object-cover grayscale contrast-[1.05]" />
         ) : (

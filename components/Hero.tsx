@@ -71,7 +71,7 @@ export default function Hero() {
           </div>
         </nav>
 
-        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-end pb-[clamp(72px,12vh,128px)] pt-6 [--h1:14vw] md:[--h1:clamp(64px,10.5vw,168px)]">
+        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-start pb-14 pt-[clamp(32px,9svh,88px)] md:justify-end md:pb-[clamp(72px,12vh,128px)] md:pt-6 [--h1:14vw] md:[--h1:clamp(64px,10.5vw,168px)]">
           <h1 data-hero className="stagger" aria-label="Law for emerging India.">
             <span aria-hidden="true"><span>Law for</span></span>
             <span aria-hidden="true" className="max-md:pl-[.8em]!"><span>emerging</span></span>

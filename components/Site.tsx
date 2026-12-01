@@ -118,7 +118,7 @@ export default function Site() {
           <div className={`${WRAP} ${ROW}`}>
             <h2 className={NOTE}>Practice</h2>
             <div className={MAIN}>
-              <p data-reveal="lines" className="lead mb-[.55em] max-w-[14em] text-maroon">
+              <p data-reveal="lines" className="lead mb-8 max-w-[14em] text-maroon md:mb-[.55em]">
                 From incorporation to the Supreme Court.
               </p>
               <ul className="grid grid-cols-1 gap-x-12 gap-y-9 sm:grid-cols-2">
@@ -137,7 +137,7 @@ export default function Site() {
           <div className={`${WRAP} ${ROW}`}>
             <h2 className={NOTE}>Representative work</h2>
           </div>
-          <ul className={`${WRAP} mt-10`}>
+          <ul className={`${WRAP} mt-4 md:mt-10`}>
             {WORK.map(([area, what]) => (
               <li key={area} data-reveal="slide" className={`${ROW} items-baseline gap-y-1.5 border-t border-line py-[22px] last:border-b`}>
                 <p className="col-span-12 font-display font-semibold text-gold-deep md:col-span-3">{area}</p>
