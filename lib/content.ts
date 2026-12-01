@@ -127,7 +127,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     role: "Policy Counsel",
     bio: [
       "Tara advises ECL on policy engagement and its work with governments and the judiciary. She co-founded Political Shakti, a non-partisan collective that presses for more women MLAs and MPs, and was Director of Software Development, Asia Pacific, at Oracle.",
-      "For 12 years she has advised election campaigns, from city wards to national races. As co-founder of Citizens for Bengaluru, she worked with the Karnataka government on suburban rail and bus lanes. She has presented to two Rajya Sabha Standing Committees and to the Justice Verma Committee on rape law reform.",
+      "Political Shakti's Selfless Selfie campaign for the Bihar elections won a Cannes Lions Gold and two Silvers in 2022. For 12 years she has advised election campaigns, from city wards to national races. As co-founder of Citizens for Bengaluru, she worked with the Karnataka government on suburban rail and bus lanes. She has presented to two Rajya Sabha Standing Committees and to the Justice Verma Committee on rape law reform.",
     ],
     edu: ["M.S., Computer Science, University of South Carolina", "Certificate in Public Policy Analysis, London School of Economics and Political Science"],
   },
