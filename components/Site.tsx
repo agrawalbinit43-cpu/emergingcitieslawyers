@@ -142,17 +142,17 @@ export default function Site() {
               <li key={area} data-reveal="slide" className={`${ROW} items-baseline gap-y-1.5 border-t border-line py-[22px] last:border-b`}>
                 <p className="col-span-12 font-display font-semibold text-gold-deep md:col-span-3">{area}</p>
                 <div className="col-span-12 max-w-[36em] space-y-3 text-[clamp(18px,1.4vw,21px)] leading-[1.5] md:col-span-9 md:col-start-4">
-                  {what.split("\n\n").slice(0, 3).map((para) => (
+                  {what.split("\n\n").slice(0, 4).map((para) => (
                     <p key={para}>{para}</p>
                   ))}
-                  {what.split("\n\n").length > 3 && (
+                  {what.split("\n\n").length > 4 && (
                     <details className="group">
                       <summary className="w-fit cursor-pointer list-none font-display text-[15px] font-semibold text-gold-deep underline decoration-gold-deep/50 underline-offset-4 hover:decoration-gold-deep [&::-webkit-details-marker]:hidden">
                         <span className="group-open:hidden">More</span>
                         <span className="hidden group-open:inline">Less</span>
                       </summary>
                       <div className="mt-3 space-y-3">
-                        {what.split("\n\n").slice(3).map((para) => (
+                        {what.split("\n\n").slice(4).map((para) => (
                           <p key={para}>{para}</p>
                         ))}
                       </div>
