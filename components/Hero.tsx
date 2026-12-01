@@ -304,7 +304,7 @@ export default function Hero() {
         <span aria-hidden="true" className="cue-line" />
         <span>Scroll</span>
         <span aria-hidden="true" className="text-gold/70">/</span>
-        <span className="font-normal normal-case tracking-normal text-rose/50">Where our lawyers studied and worked. Hover over or drag any point.</span>
+        <span className="font-normal normal-case tracking-normal text-rose/50">Where our lawyers studied and worked. Hover over or tap any point to see who.</span>
       </div>
     </header>
   );
