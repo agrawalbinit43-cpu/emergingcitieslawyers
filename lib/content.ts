@@ -138,6 +138,16 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
     edu: ["MBA, Indian Institute of Management Ahmedabad", "B.A. LL.B. (Hons.), National Law School of India University"],
   },
   {
+    name: "Vikram Aditya Narayan",
+    photo: "/img/vikram-aditya-narayan.jpg",
+    role: "Of Counsel",
+    bio: [
+      "Vikram is an Advocate-on-Record at the Supreme Court of India. He has run an independent practice since 2017 across constitutional, civil, commercial, insolvency, tax and regulatory litigation.",
+      "He trained in the chambers of Senior Advocate Raju Ramachandran and of Sachin Datta, before Justice Datta became a judge of the Delhi High Court. The Supreme Court of India has cited his scholarship on numerous occasions.",
+    ],
+    edu: ["National Law Institute University, Bhopal", "University College London", "Doctoral research, Humboldt University of Berlin"],
+  },
+  {
     name: "Amit Agrawal",
     photo: "/img/amit-agrawal.jpg",
     role: "Of Counsel",
@@ -169,6 +179,16 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
       "Published work covers the Insolvency and Bankruptcy Code, including the rights of dissenting financial creditors. Her LL.M. thesis examined corporate rescue and the real estate sector.",
     ],
     edu: ["LL.M., National Law University, Delhi", "B.A. LL.B., Amity University"],
+  },
+  {
+    name: "Muskan Nagpal",
+    photo: "/img/muskan-nagpal.jpg",
+    role: "Of Counsel",
+    bio: [
+      "Muskan is an advocate practising before the Supreme Court of India, the Delhi High Court and courts in Punjab. She handles civil and commercial litigation, banking and financial disputes, regulatory matters and service law.",
+      "Earlier, she worked on civil and banking disputes before courts in Ludhiana and Chandigarh.",
+    ],
+    edu: ["B.A. LL.B., Amity Law School, Delhi (Guru Gobind Singh Indraprastha University)"],
   },
 ];
 
