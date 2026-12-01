@@ -5,36 +5,21 @@ import type { TEAM } from "@/lib/content";
 
 type Person = (typeof TEAM)[number];
 
-/* The team, founders first. Desktop: one row, two cards in view, arrows to move, and a slow auto-advance
+/* The team, founders first. Desktop: one row, three cards in view, arrows to move, and a slow auto-advance
    (every 15 s) that pauses on hover, keyboard focus, an open "Read more", or reduced-motion settings.
    Phone: a plain vertical list. Every card shows its first paragraph and education; the rest sits behind "Read more". */
 
 const ROTATE_MS = 15000;
 
-function Edu({ items, play }: { items: string[]; play: boolean }) {
-  /* each line splits into the degree (gold small caps) and the institution, which glints once as the card arrives */
-  return (
-    <ul className="mb-4 space-y-2 border-l border-gold/50 pl-4">
-      {items.map((e) => {
-        const cut = e.indexOf(", ");
-        const deg = cut > 0 ? e.slice(0, cut) : "";
-        const inst = cut > 0 ? e.slice(cut + 2) : e;
-        return (
-          <li key={e} className="leading-[1.35]">
-            {deg && <span className="block font-display text-[12.5px] font-semibold uppercase tracking-[0.12em] text-gold">{deg}</span>}
-            <span key={play ? "on" : "off"} className={`font-text text-[16px] italic text-rose ${play ? "edu-inst" : ""}`}>{inst}</span>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-function Card({ p, open, onToggle, play = true }: { p: Person; open: boolean; onToggle: () => void; play?: boolean }) {
+function Card({ p, open, onToggle }: { p: Person; open: boolean; onToggle: () => void }) {
   const [first, ...rest] = p.bio;
   const more = rest.length > 0;
   /* education sits under the first paragraph; once "Read more" opens, it moves below the rest of the bio */
-  const edu = p.edu.length > 0 && <Edu items={p.edu} play={play} />;
+  const edu = p.edu.length > 0 && (
+    <p className="mb-3 font-text text-base italic leading-[1.6] text-rose/80">
+      {p.edu.map((e, i) => (<span key={e}>{i > 0 && <br />}{e}</span>))}
+    </p>
+  );
   const id = `bio-${p.name.toLowerCase().replace(/[^a-z]+/g, "-")}`;
   return (
     <article>
@@ -83,18 +68,8 @@ function Card({ p, open, onToggle, play = true }: { p: Person; open: boolean; on
   );
 }
 
-export default function TeamCarousel({
-  people,
-  seen = true,
-  onPair,
-  onFocus,
-}: {
-  people: Person[];
-  seen?: boolean;
-  onPair?: (names: string[]) => void;
-  onFocus?: (name: string | null) => void;
-}) {
-  const PER = 2;
+export default function TeamCarousel({ people }: { people: Person[] }) {
+  const PER = 3;
   const last = Math.max(0, people.length - PER);
   const [idx, setIdx] = useState(0);
   const [open, setOpen] = useState<Record<string, boolean>>({});
@@ -117,10 +92,6 @@ export default function TeamCarousel({
 
   const running = last > 0 && !paused && !anyOpen;
 
-  useEffect(() => {
-    onPair?.(people.slice(idx, idx + PER).map((p) => p.name));
-  }, [idx, people, onPair]);
-
   return (
     <>
       {/* Phone: vertical list */}
@@ -130,7 +101,7 @@ export default function TeamCarousel({
         ))}
       </div>
 
-      {/* Desktop: rotating row of two */}
+      {/* Desktop: rotating row of three */}
       <div
         className="relative hidden md:block"
         role="region"
@@ -149,22 +120,15 @@ export default function TeamCarousel({
             {people.map((p, i) => {
               const inView = i >= idx && i < idx + PER;
               return (
-                <li
-                  key={p.name}
-                  className="shrink-0 basis-[calc((100%-2rem)/2)]"
-                  aria-hidden={!inView}
-                  inert={!inView}
-                  onMouseEnter={() => onFocus?.(p.name)}
-                  onMouseLeave={() => onFocus?.(null)}
-                >
-                  <Card p={p} open={!!open[p.name]} onToggle={() => toggle(p.name)} play={inView && seen} />
+                <li key={p.name} className="shrink-0 basis-[calc((100%-4rem)/3)]" aria-hidden={!inView} inert={!inView}>
+                  <Card p={p} open={!!open[p.name]} onToggle={() => toggle(p.name)} />
                 </li>
               );
             })}
           </ul>
         </div>
         {last > 0 && (
-          /* one arrow beside the second photo; the gold ring fills over the 15 s wait, so the row reads as moving */
+          /* one arrow beside the third photo; the gold ring fills over the 15 s wait, so the row reads as moving */
           <button
             type="button"
             onClick={() => go(1)}

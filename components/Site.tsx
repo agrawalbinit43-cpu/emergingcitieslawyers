@@ -9,7 +9,7 @@ import Landmarks from "@/components/Landmarks";
 import Footer from "@/components/Footer";
 import AiChamber from "@/components/AiChamber";
 import ContactForm from "@/components/ContactForm";
-import TeamSection from "@/components/TeamSection";
+import TeamCarousel from "@/components/TeamCarousel";
 import { ALLIED, CLIENTS, OFFICES, PARTNERS, PRACTICE, PRINCIPLES, TEAM, WORK } from "@/lib/content";
 import { MAIN, NOTE, ROW, SECTION, WRAP } from "@/lib/ui";
 import { COMMENTARY, JOURNALS, SPEAKING } from "@/lib/writing";
@@ -98,8 +98,11 @@ export default function Site() {
         </section>
 
         <section id="team" className={`on-maroon overflow-x-clip bg-maroon text-rose ${SECTION}`}>
-          <div className={WRAP}>
-            <TeamSection people={[...PARTNERS, ...TEAM]} />
+          <div className={`${WRAP} ${ROW}`}>
+            <h2 className={NOTE}>Team</h2>
+            <div className={MAIN}>
+              <TeamCarousel people={[...PARTNERS, ...TEAM]} />
+            </div>
           </div>
         </section>
 

@@ -42,19 +42,6 @@ export const GRAPH_NODES = [
   { label: "Tech Mahindra", x: 700, y: 710, note: "Vandana spent four years as In-House Counsel at Tech Mahindra." },
   { label: "NLU Delhi", x: 270, y: 700, note: "Vandana earned her LL.M. at National Law University, Delhi." },
 ];
-/** Team section graph: the hero-graph points that belong to each person (labels must match GRAPH_NODES). */
-export const GRAPH_PEOPLE: Record<string, string[]> = {
-  "Binit Agrawal": ["NLSIU", "University of Vienna", "Supreme Court of India", "NCLAT", "Bae, Kim & Lee", "Khaitan & Company", "Lucio AI", "UNDP"],
-  "Prannv Dhawan": ["Yale Law School", "NLSIU", "Supreme Court of India", "Deloitte New York", "Information Society Project", "Centre for Policy Research", "CNLU Patna"],
-  "Tara Krishnaswamy": ["University of South Carolina", "LSE", "Oracle"],
-  "Divya Kumar Garg": ["NLSIU", "IIM Ahmedabad", "McKinsey"],
-  "Vikram Aditya Narayan": ["Supreme Court of India", "NLIU Bhopal", "University College London", "Humboldt University"],
-  "Amit Agrawal": ["GNLU", "Cyril Amarchand Mangaldas"],
-  "Aman Naqvi": ["CNLU Patna", "Supreme Court of India", "NCLAT"],
-  "Vandana Bansal": ["Tech Mahindra", "NLU Delhi"],
-  "Muskan Nagpal": ["Supreme Court of India"],
-};
-
 /** Every node links to the hub; these few links join nodes of the same kind, without closing into a ring. */
 export const GRAPH_LINKS: [number, number][] = [[0, 8], [0, 9], [7, 10], [4, 11], [1, 2], [3, 4], [6, 5], [7, 6], [13, 15], [14, 15], [16, 17], [19, 20], [21, 22], [12, 18]];
 
