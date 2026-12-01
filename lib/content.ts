@@ -145,7 +145,7 @@ export const TEAM: { name: string; photo?: string; role: string; bio: string[]; 
       "Vikram is an Advocate-on-Record at the Supreme Court of India. He has run an independent practice since 2017 across constitutional, civil, commercial, insolvency, tax and regulatory litigation.",
       "He trained in the chambers of Senior Advocate Raju Ramachandran and of Sachin Datta, before Justice Datta became a judge of the Delhi High Court. The Supreme Court of India has cited his scholarship on numerous occasions.",
     ],
-    edu: ["National Law Institute University, Bhopal", "University College London", "Doctoral research, Humboldt University of Berlin"],
+    edu: ["National Law Institute University, Bhopal", "University College London", "PhD, Humboldt University of Berlin"],
   },
   {
     name: "Amit Agrawal",

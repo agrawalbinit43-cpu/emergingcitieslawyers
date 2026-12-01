@@ -25,7 +25,7 @@ function Card({ p, open, onToggle }: { p: Person; open: boolean; onToggle: () =>
     <article>
       <div className="mb-5 aspect-[4/5] w-full max-w-[260px] overflow-hidden bg-paper">
         {p.photo ? (
-          <img src={p.photo} alt={p.name} width={480} height={600} loading="lazy" decoding="async" className="h-full w-full object-cover grayscale contrast-[1.05]" />
+          <img src={p.photo} alt={p.name} width={480} height={600} decoding="async" className="h-full w-full object-cover grayscale contrast-[1.05]" />
         ) : (
           <div aria-hidden="true" className="grid h-full w-full place-items-center font-display text-[56px] font-semibold text-maroon/40">
             {p.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}
