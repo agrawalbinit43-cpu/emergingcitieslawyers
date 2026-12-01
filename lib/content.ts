@@ -15,8 +15,8 @@ export const SECTIONS = [
 export const GRAPH_VIEW = { w: 760, h: 880 };
 export const GRAPH_HUB = { label: "ECL", x: 410, y: 480, note: "Emerging Cities Lawyers: where it all comes together." };
 export const GRAPH_NODES = [
-  { label: "Yale Law School", x: 150, y: 220, note: "Prannv earned his LL.M. at Yale Law School." },
   { label: "LSE", x: 270, y: 530, note: "Tara earned a certificate in public policy analysis at the London School of Economics." },
+  { label: "Yale Law School", x: 150, y: 220, note: "Prannv earned his LL.M. at Yale Law School." },
   { label: "Supreme Court of India", x: 640, y: 432, note: "Several of our lawyers have appeared before the Supreme Court of India, and Prannv clerked for Justice B.V. Nagarathna." },
   { label: "McKinsey", x: 710, y: 310, note: "Divya worked at McKinsey & Company in Gurugram." },
   { label: "NLSIU", x: 440, y: 62, note: "Binit, Prannv and Divya studied law at the National Law School of India University." },
