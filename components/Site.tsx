@@ -53,7 +53,7 @@ export default function Site() {
                 <span className="block">The same standard of counsel.</span>
               </p>
               <p data-reveal="rise" className="max-w-[34em] text-[clamp(18px,1.35vw,21px)] leading-[1.6] [text-wrap:pretty]">
-                Young companies and fast-growing cities face the same legal questions as established ones. Good counsel is harder for them to find. We handle the deals, the regulation and the disputes.
+                Young companies and fast-growing cities face the same legal questions as established ones. Good counsel is harder for them to find. We handle the deals, the regulation, and the disputes.
               </p>
             </div>
           </div>
