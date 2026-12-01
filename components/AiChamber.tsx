@@ -4,7 +4,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { AI_CARDS, AI_CHECKS } from "@/lib/content";
+import { AI_CARDS, AI_CHECKS, APPROACH } from "@/lib/content";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -186,13 +186,13 @@ export default function AiChamber() {
 
   return (
     <div ref={root}>
-      <div className="grid grid-cols-1 gap-y-14 md:grid-cols-2 md:gap-y-[clamp(24px,3.5svh,40px)]">
+      <div className="-mx-[clamp(20px,4vw,56px)] flex snap-x snap-mandatory gap-6 overflow-x-auto px-[clamp(20px,4vw,56px)] pb-2 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-4 md:gap-0 md:overflow-visible md:px-0 md:pb-0">
         {SCENES.map(({ file, W, H, Art, alt }, i) => {
           const [name, what] = AI_CARDS[i];
           const r = W / H;
           return (
-            <figure key={file} className="relative md:px-[clamp(18px,2.2vw,36px)] md:[&:nth-child(even)]:border-l md:[&:nth-child(even)]:border-maroon/25">
-              <div className="flex aspect-[16/10] md:aspect-auto md:h-[clamp(160px,25svh,330px)] items-end justify-center border-b border-maroon/40 [container-type:size] md:-mx-[clamp(18px,2.2vw,36px)]">
+            <figure key={file} className="relative w-[82%] shrink-0 snap-start md:w-auto md:px-[clamp(14px,1.6vw,24px)] md:[&+&]:border-l md:[&+&]:border-maroon/25">
+              <div className="flex h-[170px] items-end justify-center border-b border-maroon/40 [container-type:size] md:h-[clamp(150px,13vw,200px)] md:-mx-[clamp(14px,1.6vw,24px)]">
                 <div className="sk relative" role="img" aria-label={`Line drawing: ${alt}`} style={{ ["--d" as string]: `${i * 2}s`, aspectRatio: String(r), width: `min(94cqw, ${(r * 90).toFixed(1)}cqh)` }}>
                   <div className="sk-ink city-lines absolute inset-0 [mask-size:100%_100%]" style={{ ["--img" as string]: `url(/drawings/ai-${file}.svg)` }} />
                   <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 h-full w-full" aria-hidden="true">
@@ -200,31 +200,33 @@ export default function AiChamber() {
                   </svg>
                 </div>
               </div>
-              <figcaption className="pt-6 md:pt-4">
-                <h3 className="mb-2 font-display text-[19px] font-semibold text-maroon md:inline">{name}</h3>
-                <p className="max-w-[28em] text-base leading-[1.55] md:mt-1.5">{what}</p>
+              <figcaption className="pt-4">
+                <h3 className="mb-1.5 font-display text-[18px] font-semibold text-maroon">{name}</h3>
+                <p className="max-w-[24em] text-[15px] leading-[1.5]">{what}</p>
               </figcaption>
             </figure>
           );
         })}
       </div>
 
-      <div className="checks relative mt-[clamp(56px,6vw,88px)] border border-maroon/40 p-[clamp(22px,2.6vw,36px)] md:flex md:items-end md:justify-between md:gap-10">
-        <div>
-          <h3 className="note mb-4">Our checks</h3>
-          <ul className="max-w-[40em]">
-            {AI_CHECKS.map((c) => (
-              <li key={c} className="relative border-t border-line py-3 pl-[30px] text-base leading-[1.5] before:absolute before:left-0.5 before:top-[1.2em] before:h-[7px] before:w-[13px] before:-rotate-45 before:border-b-2 before:border-l-2 before:border-gold-deep">
-                {c}
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div aria-hidden="true" className="mt-8 w-[280px] max-w-full shrink-0 md:mt-0">
+      <div className="checks mt-[clamp(40px,4.5vw,64px)] grid grid-cols-1 items-end gap-8 border-t border-maroon/30 pt-7 md:grid-cols-2 lg:grid-cols-[1fr_1fr_auto] lg:gap-10">
+        {([["Our checks", AI_CHECKS], ["Our approach", APPROACH]] as const).map(([title, items]) => (
+          <div key={title} className="self-start">
+            <h3 className="note mb-3">{title}</h3>
+            <ul className="flex flex-col gap-1.5">
+              {items.map((c) => (
+                <li key={c} className="relative pl-[26px] text-[15px] leading-[1.5] before:absolute before:left-0.5 before:top-[.5em] before:h-[6px] before:w-[12px] before:-rotate-45 before:border-b-2 before:border-l-2 before:border-gold-deep">
+                  {c}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <div aria-hidden="true" className="w-[230px] max-w-full shrink-0">
           <svg viewBox="0 0 172 44" className="sig w-full overflow-visible">
             <path d={SIGN} fill="none" stroke="var(--color-gold-deep)" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          <span className="block border-t border-maroon/40 pt-2 whitespace-nowrap text-[13px] italic text-dust">Always reviewed and signed off by a lawyer</span>
+          <span className="block border-t border-maroon/40 pt-1.5 text-right text-[12.5px] italic text-maroon/75">Reviewed and signed off by a lawyer</span>
         </div>
       </div>
     </div>

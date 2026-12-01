@@ -2,10 +2,9 @@
 
 export const SECTIONS = [
   { id: "about", label: "About" },
-  { id: "ai", label: "AI" },
+  { id: "approach", label: "How we work" },
   { id: "team", label: "Team" },
   { id: "practice", label: "Practice" },
-  { id: "approach", label: "Approach" },
   { id: "work", label: "Work" },
   { id: "writing", label: "Thought leadership" },
   { id: "contact", label: "Contact" },
@@ -54,12 +53,15 @@ export const PRACTICE = [
   ["Competition & antitrust", "Merger filings and CCI cases, including digital markets."],
   ["Employment & labour", "Contracts, policies, labour codes and exits."],
   ["Technology, data & AI", "DPDP compliance, SaaS agreements and AI governance."],
+  ["AI transformation", "AI adoption for legal teams, and legal know-how for AI companies."],
+  ["India strategy", "Structure, location and first hires."],
 ] as const;
 
 export const WORK = [
   ["Venture financing", "Guided early- to mid-stage founders from incorporation and NDAs through term sheets to convertible note rounds."],
   ["Funds & PE", "Worked on deal structuring and investments for leading fund managers and investors, and advised a US-fund on their India strategy."],
   ["India entry", "Helped set up a foreign technology company’s back office in India: strategy, entity, compliance, employment, and trade marks."],
+  ["AI transformation", "Helped an AI company develop the legal module of its product.\n\nLed AI adoption across a law firm."],
   ["Trade marks", "Acted for a range of clients on trade mark applications, registrations, and disputes."],
   ["Litigation", "Appeared before the Supreme Court, High Courts in several states, company law tribunals, and local courts across commercial, constitutional, and consumer matters.\n\nActed in Supreme Court cases on Pegasus spyware surveillance and the Waqf (Amendment) Act, and on caste surveys and reservations.\n\nAssisted the amicus in the Indian Medical Association case on misleading drug advertisements.\n\nAlso handled UAPA bail, prison safety, pay parity between Assam Rifles riflemen and the BSF, and a medical teachers’ association’s case on who may teach in medical colleges."],
   ["Arbitration & mediation", "Acted in a DIAC arbitration that ended in settlement, and in court-annexed mediation."],
@@ -69,33 +71,25 @@ export const WORK = [
   ["Government advisory", "Advised the Climate Change Council, Government of Meghalaya, on enforcement."],
 ] as const;
 
-export const PRINCIPLES = [
-  ["Clear", "The answer first, in plain language."],
-  ["Practical", "No work or cost the problem doesn’t need."],
-  ["Responsive", "Quick turnarounds, straight from the lawyers doing the work."],
-  ["Fee transparency", "Fixed fees or simple retainers, agreed upfront."],
-] as const;
+export const APPROACH = [
+  "Clear answers in plain language.",
+  "Replies from the lawyer on your matter.",
+  "Fixed fees, agreed upfront.",
+];
 
 /** The AI section: four line-drawing cards (components/AiChamber.tsx draws them, in this order). */
 export const AI_CARDS = [
-  ["On our machines", "Our AI tools and agents run locally. Sensitive files stay with us."],
-  ["Built in-house", "We assemble our tools from open-source parts, so we know what each step does with your files."],
-  ["Faster", "AI handles what it does best. You pay for legal judgement, never for software or for tasks a machine does better."],
-  ["Co-created", "We team up with AI platforms to tailor products for legal work, then use them on your matters."],
+  ["On our machines", "Tools and agents run locally. Sensitive files stay with us."],
+  ["Built in-house", "Assembled from open-source parts, so we know what each step does."],
+  ["Faster", "AI takes the machine work. You pay only for legal judgement."],
+  ["Co-created", "We tailor products with AI platforms, then use them on your matters."],
 ] as const;
 
 export const AI_CHECKS = [
-  "Our lawyers remain responsible for every draft.",
+  "We stay responsible for every draft.",
   "Your engagement letter names our tools.",
   "You can opt out of any of them.",
 ];
-
-export const ALLIED = [
-  ["AI transformation", "Where AI fits, which tools, governance and training."],
-  ["Operations", "HR, payroll, finance, procurement, compliance calendars and vendors."],
-  ["India strategy", "Subsidiary, GCC or service-provider models, and first hires, for foreign start-ups."],
-  ["Cross-border compliance", "FEMA, data transfers and intra-group arrangements."],
-] as const;
 
 export const PARTNERS = [
   {

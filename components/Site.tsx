@@ -10,7 +10,8 @@ import Footer from "@/components/Footer";
 import AiChamber from "@/components/AiChamber";
 import ContactForm from "@/components/ContactForm";
 import TeamCarousel from "@/components/TeamCarousel";
-import { ALLIED, CLIENTS, OFFICES, PARTNERS, PRACTICE, PRINCIPLES, TEAM, WORK } from "@/lib/content";
+import Credentials from "@/components/Credentials";
+import { CLIENTS, OFFICES, PARTNERS, PRACTICE, TEAM, WORK } from "@/lib/content";
 import { MAIN, NOTE, ROW, SECTION, WRAP } from "@/lib/ui";
 import { COMMENTARY, JOURNALS, SPEAKING } from "@/lib/writing";
 
@@ -80,24 +81,30 @@ export default function Site() {
           </div>
         </section>
 
-        <section id="ai" className={`bg-blush ${SECTION} lg:pt-[clamp(56px,9svh,112px)]`}>
+        <section id="approach" className={`relative bg-blush pb-[clamp(56px,6vw,88px)] pt-[clamp(88px,10vw,144px)] lg:pt-[clamp(56px,9svh,112px)]`}>
+          {/* old links to #ai still land here */}
+          <span id="ai" aria-hidden="true" className="absolute top-0" />
           <div className={`${WRAP} ${ROW}`}>
-            <h2 className={NOTE}>AI-native</h2>
+            <h2 className={NOTE}>How we work</h2>
             <div className={MAIN}>
               <p data-reveal="lines" className="lead mb-[.55em] max-w-[14em] text-maroon">
                 AI does the groundwork. Lawyers own the advice.
               </p>
               <p data-reveal="rise" className="max-w-[34em] text-[clamp(18px,1.35vw,21px)] leading-[1.6] [text-wrap:pretty]">
-                We build AI tools for legal practice and run them on our own devices. Matters move faster and stay private.
+                Our AI tools keep matters moving and private. That leaves us time for the question you brought.
               </p>
             </div>
           </div>
           <div className={`${WRAP} mt-[clamp(40px,5vw,64px)] lg:mt-[clamp(28px,4.5svh,52px)]`}>
             <AiChamber />
           </div>
+
         </section>
 
         <section id="team" className={`on-maroon overflow-x-clip bg-maroon text-rose ${SECTION}`}>
+          <div className={WRAP}>
+            <Credentials />
+          </div>
           <div className={`${WRAP} ${ROW}`}>
             <h2 className={NOTE}>Team</h2>
             <div className={MAIN}>
@@ -125,40 +132,6 @@ export default function Site() {
                 ))}
               </ul>
             </div>
-          </div>
-        </section>
-
-        <section id="approach" className={`bg-blush ${SECTION}`}>
-          <div className={`${WRAP} ${ROW}`}>
-            <h2 className={NOTE}>How we work</h2>
-            <p data-reveal="lines" className={`${MAIN} lead max-w-[14em] text-maroon`}>
-              Good counsel answers the question you actually have.
-            </p>
-          </div>
-          <div className={WRAP}>
-            <div data-reveal="draw" className="mt-[clamp(40px,5vw,64px)] h-0.5 bg-gold-deep" />
-            <ul className="grid grid-cols-1 gap-x-6 gap-y-8 pt-7 sm:grid-cols-2 lg:grid-cols-4">
-              {PRINCIPLES.map(([name, what]) => (
-                <li key={name} data-reveal="rise">
-                  <h3 className="mb-2 font-display text-[21px] font-semibold text-maroon">{name}</h3>
-                  <p className="text-base leading-[1.55]">{what}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div className={`${WRAP} ${ROW} mt-[clamp(72px,8vw,112px)]`}>
-            <div className={NOTE}>
-              <h3>Allied advisory</h3>
-            </div>
-            <dl className={`${MAIN} grid max-w-[52em] grid-cols-1 gap-x-10 gap-y-7 sm:grid-cols-2`}>
-              {ALLIED.map(([name, what]) => (
-                <div key={name} data-reveal="rise">
-                  <dt className="mb-1 font-display font-semibold text-maroon">{name}</dt>
-                  <dd className="text-base leading-[1.55] text-dust">{what}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </section>
 
