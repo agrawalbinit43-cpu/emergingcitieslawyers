@@ -376,3 +376,6 @@
   .cred-band { overflow-x: auto; }
 }
 
+/* in the hero the line runs the full screen width and needs no space under it */
+.hero-cred .cred { margin-bottom: 0; }
+.hero-cred .cred-band { -webkit-mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, transparent, #000 48px, #000 calc(100% - 48px), transparent); }

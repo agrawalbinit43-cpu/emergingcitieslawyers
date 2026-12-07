@@ -10,7 +10,6 @@ import Footer from "@/components/Footer";
 import AiChamber from "@/components/AiChamber";
 import ContactForm from "@/components/ContactForm";
 import TeamCarousel from "@/components/TeamCarousel";
-import Credentials from "@/components/Credentials";
 import { CLIENTS, OFFICES, PARTNERS, PRACTICE, TEAM, WORK } from "@/lib/content";
 import { MAIN, NOTE, ROW, SECTION, WRAP } from "@/lib/ui";
 import { COMMENTARY, JOURNALS, SPEAKING } from "@/lib/writing";
@@ -105,7 +104,6 @@ export default function Site() {
           <div className={`${WRAP} ${ROW}`}>
             <h2 className={NOTE}>Team</h2>
             <div className={MAIN}>
-              <Credentials />
               <TeamCarousel people={[...PARTNERS, ...TEAM]} />
             </div>
           </div>

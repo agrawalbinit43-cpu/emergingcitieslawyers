@@ -6,11 +6,12 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { AGREED_EVENT, MENU_EVENT, hasAgreed } from "@/lib/lock";
 import { WRAP } from "@/lib/ui";
+import Credentials from "@/components/Credentials";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 /* The hero is type only: the headline spans the page, the lede sits low on the right (a Swiss, asymmetric layout).
-   The institutions that used to float here now run as a quiet line on the Team band (components/Credentials.tsx). */
+   The institutions run as a quiet line along the foot of the hero (components/Credentials.tsx). */
 export default function Hero() {
   const root = useRef<HTMLElement>(null);
 
@@ -71,7 +72,7 @@ export default function Hero() {
           </div>
         </nav>
 
-        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-start pb-14 pt-[clamp(32px,9svh,88px)] md:justify-end md:pb-[clamp(72px,12vh,128px)] md:pt-6 [--h1:14vw] md:[--h1:clamp(64px,10.5vw,168px)]">
+        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-start pb-14 pt-[clamp(32px,9svh,88px)] md:justify-end md:pb-[clamp(40px,7vh,80px)] md:pt-6 [--h1:14vw] md:[--h1:clamp(64px,10.5vw,168px)]">
           <h1 data-hero className="stagger" aria-label="Law for emerging India.">
             <span aria-hidden="true"><span>Law for</span></span>
             <span aria-hidden="true" className="max-md:pl-[.8em]!"><span>emerging</span></span>
@@ -81,6 +82,10 @@ export default function Hero() {
             We are an AI-native law firm for emerging businesses, emerging cities, and audacious individuals. Our lawyers trained at leading law schools and firms in India and abroad. We aspire to take that standard of counsel beyond big legal budgets. We use AI for everything automatable, and aim to make the experience of consuming legal services joyful.
           </p>
         </div>
+      </div>
+      {/* edge to edge, so the names enter at one side of the screen and leave at the other */}
+      <div className="hero-cred relative z-10 pb-[clamp(20px,3.5vh,36px)]">
+        <Credentials />
       </div>
     </header>
   );
