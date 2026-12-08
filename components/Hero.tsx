@@ -72,7 +72,7 @@ export default function Hero() {
           </div>
         </nav>
 
-        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-start pb-14 pt-[clamp(32px,9svh,88px)] md:justify-end md:pb-[clamp(40px,7vh,80px)] md:pt-6 [--h1:14vw] md:[--h1:clamp(64px,10.5vw,168px)]">
+        <div className="hero-text pointer-events-auto flex flex-1 flex-col justify-start pb-14 pt-[clamp(32px,9svh,88px)] md:justify-end md:pb-[clamp(40px,7vh,80px)] md:pt-6 [--h1:13vw] md:[--h1:clamp(56px,9.4vw,150px)]">
           <h1 data-hero className="stagger" aria-label="Law for emerging India.">
             <span aria-hidden="true"><span>Law for</span></span>
             <span aria-hidden="true" className="max-md:pl-[.8em]!"><span>emerging</span></span>
@@ -84,7 +84,7 @@ export default function Hero() {
         </div>
       </div>
       {/* edge to edge, so the names enter at one side of the screen and leave at the other */}
-      <div className="hero-cred relative z-10 pb-[clamp(20px,3.5vh,36px)]">
+      <div className="hero-cred relative z-10 pb-[clamp(40px,8vh,80px)]">
         <Credentials />
       </div>
     </header>
