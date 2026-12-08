@@ -84,7 +84,7 @@ export default function Hero() {
         </div>
       </div>
       {/* edge to edge, so the names enter at one side of the screen and leave at the other */}
-      <div className="hero-cred relative z-10 pb-[clamp(40px,8vh,80px)]">
+      <div className="hero-cred relative z-10 pb-[clamp(28px,5.6vh,56px)]">
         <Credentials />
       </div>
     </header>
